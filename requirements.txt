@@ -1,2 +1,6 @@
 langflow==1.13.4
+# Postgres driver for the SQL components
 psycopg2-binary==2.9.13
+# Gmail component (optional Langflow extra; versions pinned by langflow-base 1.13.4)
+composio==0.16.0
+composio-langchain==0.16.0
