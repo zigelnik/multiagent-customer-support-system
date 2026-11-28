@@ -596,7 +596,7 @@
             ],
             "frozen": false,
             "icon": "bot",
-            "last_updated": "2026-11-27T13:56:26.472Z",
+            "last_updated": "2026-11-27T13:47:29.379Z",
             "legacy": false,
             "lf_version": "1.13.4",
             "metadata": {
@@ -1064,19 +1064,6 @@
                       "model_class": "ChatOpenAI",
                       "model_name_param": "model"
                     },
-                    "name": "gpt-5-2025-08-07",
-                    "provider": "OpenAI"
-                  },
-                  {
-                    "category": "OpenAI",
-                    "icon": "OpenAI",
-                    "metadata": {
-                      "api_key_param": "api_key",
-                      "context_length": 128000,
-                      "max_tokens_field_name": "max_tokens",
-                      "model_class": "ChatOpenAI",
-                      "model_name_param": "model"
-                    },
                     "name": "gpt-4o-mini-transcribe-2025-12-15",
                     "provider": "OpenAI"
                   },
@@ -1090,7 +1077,20 @@
                       "model_class": "ChatOpenAI",
                       "model_name_param": "model"
                     },
-                    "name": "chat-latest",
+                    "name": "gpt-5-2025-08-07",
+                    "provider": "OpenAI"
+                  },
+                  {
+                    "category": "OpenAI",
+                    "icon": "OpenAI",
+                    "metadata": {
+                      "api_key_param": "api_key",
+                      "context_length": 128000,
+                      "max_tokens_field_name": "max_tokens",
+                      "model_class": "ChatOpenAI",
+                      "model_name_param": "model"
+                    },
+                    "name": "tts-1-1106",
                     "provider": "OpenAI"
                   },
                   {
@@ -1116,7 +1116,7 @@
                       "model_class": "ChatOpenAI",
                       "model_name_param": "model"
                     },
-                    "name": "gpt-realtime-translate",
+                    "name": "gpt-5-pro-2025-10-06",
                     "provider": "OpenAI"
                   },
                   {
@@ -1462,7 +1462,7 @@
             ],
             "frozen": false,
             "icon": "bot",
-            "last_updated": "2026-11-27T13:56:26.486Z",
+            "last_updated": "2026-11-27T13:47:29.388Z",
             "legacy": false,
             "lf_version": "1.13.4",
             "metadata": {
@@ -1911,7 +1911,7 @@
                       "model_class": "ChatOpenAI",
                       "model_name_param": "model"
                     },
-                    "name": "tts-1-hd-1106",
+                    "name": "gpt-5",
                     "provider": "OpenAI"
                   },
                   {
@@ -1924,7 +1924,7 @@
                       "model_class": "ChatOpenAI",
                       "model_name_param": "model"
                     },
-                    "name": "gpt-realtime-mini",
+                    "name": "gpt-4o",
                     "provider": "OpenAI"
                   },
                   {
@@ -1937,7 +1937,7 @@
                       "model_class": "ChatOpenAI",
                       "model_name_param": "model"
                     },
-                    "name": "gpt-5.4",
+                    "name": "gpt-4o-mini-transcribe",
                     "provider": "OpenAI"
                   },
                   {
@@ -1950,7 +1950,7 @@
                       "model_class": "ChatOpenAI",
                       "model_name_param": "model"
                     },
-                    "name": "gpt-4o-transcribe-diarize",
+                    "name": "gpt-image-2-2026-04-21",
                     "provider": "OpenAI"
                   },
                   {
@@ -1963,7 +1963,7 @@
                       "model_class": "ChatOpenAI",
                       "model_name_param": "model"
                     },
-                    "name": "gpt-image-1-mini",
+                    "name": "gpt-4o-mini-tts-2025-12-15",
                     "provider": "OpenAI"
                   },
                   {
@@ -2372,7 +2372,7 @@
             ],
             "frozen": false,
             "icon": "bot",
-            "last_updated": "2026-11-27T13:56:26.494Z",
+            "last_updated": "2026-11-27T13:52:23.730Z",
             "legacy": false,
             "lf_version": "1.13.4",
             "metadata": {
@@ -2407,7 +2407,7 @@
               {
                 "allows_loop": false,
                 "cache": true,
-                "display_name": "Response",
+                "display_name": "Toolset",
                 "group_outputs": false,
                 "hidden": null,
                 "loop_types": null,
@@ -2426,11 +2426,9 @@
             "pinned": false,
             "template": {
               "_frontend_node_flow_id": {
-                "input_types": [],
                 "value": "1f7962a3-07b6-45f5-b2c7-d8cab2ba5fb3"
               },
               "_frontend_node_folder_id": {
-                "input_types": [],
                 "value": "c724e27a-8f4c-4e05-af40-8f696d7bf79a"
               },
               "_type": "Component",
@@ -2484,7 +2482,7 @@
                 "api_editable": false,
                 "display_name": "API Key",
                 "dynamic": false,
-                "info": "Overrides global provider settings. Leave blank to use your pre-configured API Key.",
+                "info": "Falls back to GOOGLE_API_KEY environment variable",
                 "input_types": [],
                 "load_from_db": false,
                 "name": "api_key",
@@ -2657,7 +2655,7 @@
                 "type": "str",
                 "value": ""
               },
-              "is_refresh": true,
+              "is_refresh": false,
               "max_iterations": {
                 "_input_type": "IntInput",
                 "advanced": true,
@@ -2821,7 +2819,7 @@
                       "model_class": "ChatOpenAI",
                       "model_name_param": "model"
                     },
-                    "name": "tts-1",
+                    "name": "gpt-4o-mini-transcribe-2025-12-15",
                     "provider": "OpenAI"
                   },
                   {
@@ -2834,7 +2832,7 @@
                       "model_class": "ChatOpenAI",
                       "model_name_param": "model"
                     },
-                    "name": "omni-moderation-2024-09-26",
+                    "name": "gpt-5-2025-08-07",
                     "provider": "OpenAI"
                   },
                   {
@@ -2847,7 +2845,7 @@
                       "model_class": "ChatOpenAI",
                       "model_name_param": "model"
                     },
-                    "name": "gpt-realtime-2.1-mini",
+                    "name": "tts-1-1106",
                     "provider": "OpenAI"
                   },
                   {
@@ -2860,7 +2858,7 @@
                       "model_class": "ChatOpenAI",
                       "model_name_param": "model"
                     },
-                    "name": "gpt-realtime-2025-08-28",
+                    "name": "gpt-5.5-pro",
                     "provider": "OpenAI"
                   },
                   {
@@ -2873,7 +2871,7 @@
                       "model_class": "ChatOpenAI",
                       "model_name_param": "model"
                     },
-                    "name": "gpt-live-transcribe",
+                    "name": "gpt-5-pro-2025-10-06",
                     "provider": "OpenAI"
                   },
                   {
@@ -3241,7 +3239,7 @@
           "x": -370.3830734619442,
           "y": 414.3719457330831
         },
-        "selected": false,
+        "selected": true,
         "type": "genericNode"
       },
       {
@@ -3266,7 +3264,7 @@
             ],
             "frozen": false,
             "icon": "database",
-            "last_updated": "2026-11-27T13:56:34.699Z",
+            "last_updated": "2026-11-27T13:51:34.568Z",
             "legacy": false,
             "lf_version": "1.13.4",
             "metadata": {
@@ -3498,7 +3496,7 @@
             },
             "tool_mode": true
           },
-          "showNode": true,
+          "showNode": false,
           "type": "SQLComponent"
         },
         "dragging": false,
@@ -3507,7 +3505,7 @@
           "x": 275.0453638781627,
           "y": 912.5620949489501
         },
-        "selected": true,
+        "selected": false,
         "type": "genericNode"
       },
       {
@@ -3859,7 +3857,7 @@
             ],
             "frozen": false,
             "icon": "Gmail",
-            "last_updated": "2026-11-27T13:56:26.506Z",
+            "last_updated": "2026-11-27T13:52:11.992Z",
             "legacy": false,
             "lf_version": "1.13.4",
             "metadata": {
@@ -7474,7 +7472,7 @@
             ],
             "frozen": false,
             "icon": "ticket-plus",
-            "last_updated": "2026-11-27T13:56:26.512Z",
+            "last_updated": "2026-11-27T13:51:52.809Z",
             "legacy": false,
             "lf_version": "1.13.4",
             "metadata": {
@@ -7854,7 +7852,7 @@
             ],
             "frozen": false,
             "icon": "ticket-check",
-            "last_updated": "2026-11-27T13:56:26.514Z",
+            "last_updated": "2026-11-27T13:51:47.725Z",
             "legacy": false,
             "lf_version": "1.13.4",
             "metadata": {
@@ -8118,17 +8116,17 @@
       }
     ],
     "viewport": {
-      "x": 279.55127960931725,
-      "y": -128.9535111779212,
-      "zoom": 0.6661809259955382
+      "x": 385.89307938308536,
+      "y": 190.96856014603668,
+      "zoom": 0.4597585345189383
     }
   },
   "description": "3-centric Agent multi system",
   "endpoint_name": null,
-  "id": "1f7962a3-07b6-45f5-b2c7-d8cab2ba5fb3",
+  "id": "eccc8baf-1699-40bd-89ba-fa1c075746cf",
   "is_component": false,
   "last_tested_version": "1.13.4",
-  "locked": false,
-  "name": "multiagent",
+  "locked": true,
+  "name": "Customer-Workflow Multi-Agent (backup 2026-11-27 15:55)",
   "tags": []
 }
