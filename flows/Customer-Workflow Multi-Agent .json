@@ -7,7 +7,7 @@
         "data": {
           "sourceHandle": {
             "dataType": "Agent",
-            "id": "Agent-onEDn",
+            "id": "Agent-So5p7",
             "name": "component_as_tool",
             "output_types": [
               "Tool"
@@ -15,19 +15,19 @@
           },
           "targetHandle": {
             "fieldName": "tools",
-            "id": "Agent-H4yKp",
+            "id": "Agent-ahRQD",
             "inputTypes": [
               "Tool"
             ],
             "type": "other"
           }
         },
-        "id": "xy-edge__Agent-onEDn{œdataTypeœ:œAgentœ,œidœ:œAgent-onEDnœ,œnameœ:œcomponent_as_toolœ,œoutput_typesœ:[œToolœ]}-Agent-H4yKp{œfieldNameœ:œtoolsœ,œidœ:œAgent-H4yKpœ,œinputTypesœ:[œToolœ],œtypeœ:œotherœ}",
+        "id": "reactflow__edge-Agent-So5p7{œdataTypeœ:œAgentœ,œidœ:œAgent-So5p7œ,œnameœ:œcomponent_as_toolœ,œoutput_typesœ:[œToolœ]}-Agent-ahRQD{œfieldNameœ:œtoolsœ,œidœ:œAgent-ahRQDœ,œinputTypesœ:[œToolœ],œtypeœ:œotherœ}",
         "selected": false,
-        "source": "Agent-onEDn",
-        "sourceHandle": "{œdataTypeœ:œAgentœ,œidœ:œAgent-onEDnœ,œnameœ:œcomponent_as_toolœ,œoutput_typesœ:[œToolœ]}",
-        "target": "Agent-H4yKp",
-        "targetHandle": "{œfieldNameœ:œtoolsœ,œidœ:œAgent-H4yKpœ,œinputTypesœ:[œToolœ],œtypeœ:œotherœ}"
+        "source": "Agent-So5p7",
+        "sourceHandle": "{œdataTypeœ:œAgentœ,œidœ:œAgent-So5p7œ,œnameœ:œcomponent_as_toolœ,œoutput_typesœ:[œToolœ]}",
+        "target": "Agent-ahRQD",
+        "targetHandle": "{œfieldNameœ:œtoolsœ,œidœ:œAgent-ahRQDœ,œinputTypesœ:[œToolœ],œtypeœ:œotherœ}"
       },
       {
         "animated": false,
@@ -35,7 +35,7 @@
         "data": {
           "sourceHandle": {
             "dataType": "Agent",
-            "id": "Agent-1BPLT",
+            "id": "Agent-iLW32",
             "name": "component_as_tool",
             "output_types": [
               "Tool"
@@ -43,19 +43,19 @@
           },
           "targetHandle": {
             "fieldName": "tools",
-            "id": "Agent-H4yKp",
+            "id": "Agent-ahRQD",
             "inputTypes": [
               "Tool"
             ],
             "type": "other"
           }
         },
-        "id": "xy-edge__Agent-1BPLT{œdataTypeœ:œAgentœ,œidœ:œAgent-1BPLTœ,œnameœ:œcomponent_as_toolœ,œoutput_typesœ:[œToolœ]}-Agent-H4yKp{œfieldNameœ:œtoolsœ,œidœ:œAgent-H4yKpœ,œinputTypesœ:[œToolœ],œtypeœ:œotherœ}",
+        "id": "reactflow__edge-Agent-iLW32{œdataTypeœ:œAgentœ,œidœ:œAgent-iLW32œ,œnameœ:œcomponent_as_toolœ,œoutput_typesœ:[œToolœ]}-Agent-ahRQD{œfieldNameœ:œtoolsœ,œidœ:œAgent-ahRQDœ,œinputTypesœ:[œToolœ],œtypeœ:œotherœ}",
         "selected": false,
-        "source": "Agent-1BPLT",
-        "sourceHandle": "{œdataTypeœ:œAgentœ,œidœ:œAgent-1BPLTœ,œnameœ:œcomponent_as_toolœ,œoutput_typesœ:[œToolœ]}",
-        "target": "Agent-H4yKp",
-        "targetHandle": "{œfieldNameœ:œtoolsœ,œidœ:œAgent-H4yKpœ,œinputTypesœ:[œToolœ],œtypeœ:œotherœ}"
+        "source": "Agent-iLW32",
+        "sourceHandle": "{œdataTypeœ:œAgentœ,œidœ:œAgent-iLW32œ,œnameœ:œcomponent_as_toolœ,œoutput_typesœ:[œToolœ]}",
+        "target": "Agent-ahRQD",
+        "targetHandle": "{œfieldNameœ:œtoolsœ,œidœ:œAgent-ahRQDœ,œinputTypesœ:[œToolœ],œtypeœ:œotherœ}"
       },
       {
         "animated": false,
@@ -63,7 +63,7 @@
         "data": {
           "sourceHandle": {
             "dataType": "Agent",
-            "id": "Agent-H4yKp",
+            "id": "Agent-ahRQD",
             "name": "response",
             "output_types": [
               "Message"
@@ -71,19 +71,19 @@
           },
           "targetHandle": {
             "fieldName": "agent_message",
-            "id": "FinalAnswerFilter-fx01",
+            "id": "FinalAnswerFilter-evw8K",
             "inputTypes": [
               "Message"
             ],
             "type": "other"
           }
         },
-        "id": "xy-edge__Agent-H4yKp{œdataTypeœ:œAgentœ,œidœ:œAgent-H4yKpœ,œnameœ:œresponseœ,œoutput_typesœ:[œMessageœ]}-FinalAnswerFilter-fx01{œfieldNameœ:œagent_messageœ,œidœ:œFinalAnswerFilter-fx01œ,œinputTypesœ:[œMessageœ],œtypeœ:œotherœ}",
+        "id": "reactflow__edge-Agent-ahRQD{œdataTypeœ:œAgentœ,œidœ:œAgent-ahRQDœ,œnameœ:œresponseœ,œoutput_typesœ:[œMessageœ]}-FinalAnswerFilter-evw8K{œfieldNameœ:œagent_messageœ,œidœ:œFinalAnswerFilter-evw8Kœ,œinputTypesœ:[œMessageœ],œtypeœ:œotherœ}",
         "selected": false,
-        "source": "Agent-H4yKp",
-        "sourceHandle": "{œdataTypeœ:œAgentœ,œidœ:œAgent-H4yKpœ,œnameœ:œresponseœ,œoutput_typesœ:[œMessageœ]}",
-        "target": "FinalAnswerFilter-fx01",
-        "targetHandle": "{œfieldNameœ:œagent_messageœ,œidœ:œFinalAnswerFilter-fx01œ,œinputTypesœ:[œMessageœ],œtypeœ:œotherœ}"
+        "source": "Agent-ahRQD",
+        "sourceHandle": "{œdataTypeœ:œAgentœ,œidœ:œAgent-ahRQDœ,œnameœ:œresponseœ,œoutput_typesœ:[œMessageœ]}",
+        "target": "FinalAnswerFilter-evw8K",
+        "targetHandle": "{œfieldNameœ:œagent_messageœ,œidœ:œFinalAnswerFilter-evw8Kœ,œinputTypesœ:[œMessageœ],œtypeœ:œotherœ}"
       },
       {
         "animated": false,
@@ -91,7 +91,7 @@
         "data": {
           "sourceHandle": {
             "dataType": "FinalAnswerFilter",
-            "id": "FinalAnswerFilter-fx01",
+            "id": "FinalAnswerFilter-evw8K",
             "name": "final_message",
             "output_types": [
               "Message"
@@ -99,7 +99,7 @@
           },
           "targetHandle": {
             "fieldName": "input_value",
-            "id": "ChatOutput-YZVyu",
+            "id": "ChatOutput-s6Wrq",
             "inputTypes": [
               "Data",
               "JSON",
@@ -110,12 +110,12 @@
             "type": "other"
           }
         },
-        "id": "xy-edge__FinalAnswerFilter-fx01{œdataTypeœ:œFinalAnswerFilterœ,œidœ:œFinalAnswerFilter-fx01œ,œnameœ:œfinal_messageœ,œoutput_typesœ:[œMessageœ]}-ChatOutput-YZVyu{œfieldNameœ:œinput_valueœ,œidœ:œChatOutput-YZVyuœ,œinputTypesœ:[œDataœ,œJSONœ,œDataFrameœ,œTableœ,œMessageœ],œtypeœ:œotherœ}",
+        "id": "reactflow__edge-FinalAnswerFilter-evw8K{œdataTypeœ:œFinalAnswerFilterœ,œidœ:œFinalAnswerFilter-evw8Kœ,œnameœ:œfinal_messageœ,œoutput_typesœ:[œMessageœ]}-ChatOutput-s6Wrq{œfieldNameœ:œinput_valueœ,œidœ:œChatOutput-s6Wrqœ,œinputTypesœ:[œDataœ,œJSONœ,œDataFrameœ,œTableœ,œMessageœ],œtypeœ:œotherœ}",
         "selected": false,
-        "source": "FinalAnswerFilter-fx01",
-        "sourceHandle": "{œdataTypeœ:œFinalAnswerFilterœ,œidœ:œFinalAnswerFilter-fx01œ,œnameœ:œfinal_messageœ,œoutput_typesœ:[œMessageœ]}",
-        "target": "ChatOutput-YZVyu",
-        "targetHandle": "{œfieldNameœ:œinput_valueœ,œidœ:œChatOutput-YZVyuœ,œinputTypesœ:[œDataœ,œJSONœ,œDataFrameœ,œTableœ,œMessageœ],œtypeœ:œotherœ}"
+        "source": "FinalAnswerFilter-evw8K",
+        "sourceHandle": "{œdataTypeœ:œFinalAnswerFilterœ,œidœ:œFinalAnswerFilter-evw8Kœ,œnameœ:œfinal_messageœ,œoutput_typesœ:[œMessageœ]}",
+        "target": "ChatOutput-s6Wrq",
+        "targetHandle": "{œfieldNameœ:œinput_valueœ,œidœ:œChatOutput-s6Wrqœ,œinputTypesœ:[œDataœ,œJSONœ,œDataFrameœ,œTableœ,œMessageœ],œtypeœ:œotherœ}"
       },
       {
         "animated": false,
@@ -123,7 +123,7 @@
         "data": {
           "sourceHandle": {
             "dataType": "ChatInput",
-            "id": "ChatInput-3dQcO",
+            "id": "ChatInput-BM6m3",
             "name": "message",
             "output_types": [
               "Message"
@@ -131,19 +131,19 @@
           },
           "targetHandle": {
             "fieldName": "input_value",
-            "id": "Agent-H4yKp",
+            "id": "Agent-ahRQD",
             "inputTypes": [
               "Message"
             ],
             "type": "str"
           }
         },
-        "id": "xy-edge__ChatInput-3dQcO{œdataTypeœ:œChatInputœ,œidœ:œChatInput-3dQcOœ,œnameœ:œmessageœ,œoutput_typesœ:[œMessageœ]}-Agent-H4yKp{œfieldNameœ:œinput_valueœ,œidœ:œAgent-H4yKpœ,œinputTypesœ:[œMessageœ],œtypeœ:œstrœ}",
+        "id": "reactflow__edge-ChatInput-BM6m3{œdataTypeœ:œChatInputœ,œidœ:œChatInput-BM6m3œ,œnameœ:œmessageœ,œoutput_typesœ:[œMessageœ]}-Agent-ahRQD{œfieldNameœ:œinput_valueœ,œidœ:œAgent-ahRQDœ,œinputTypesœ:[œMessageœ],œtypeœ:œstrœ}",
         "selected": false,
-        "source": "ChatInput-3dQcO",
-        "sourceHandle": "{œdataTypeœ:œChatInputœ,œidœ:œChatInput-3dQcOœ,œnameœ:œmessageœ,œoutput_typesœ:[œMessageœ]}",
-        "target": "Agent-H4yKp",
-        "targetHandle": "{œfieldNameœ:œinput_valueœ,œidœ:œAgent-H4yKpœ,œinputTypesœ:[œMessageœ],œtypeœ:œstrœ}"
+        "source": "ChatInput-BM6m3",
+        "sourceHandle": "{œdataTypeœ:œChatInputœ,œidœ:œChatInput-BM6m3œ,œnameœ:œmessageœ,œoutput_typesœ:[œMessageœ]}",
+        "target": "Agent-ahRQD",
+        "targetHandle": "{œfieldNameœ:œinput_valueœ,œidœ:œAgent-ahRQDœ,œinputTypesœ:[œMessageœ],œtypeœ:œstrœ}"
       },
       {
         "animated": false,
@@ -151,7 +151,7 @@
         "data": {
           "sourceHandle": {
             "dataType": "SQLComponent",
-            "id": "SQLComponent-zzeoI",
+            "id": "SQLComponent-QAqgd",
             "name": "component_as_tool",
             "output_types": [
               "Tool"
@@ -159,19 +159,19 @@
           },
           "targetHandle": {
             "fieldName": "tools",
-            "id": "Agent-onEDn",
+            "id": "Agent-So5p7",
             "inputTypes": [
               "Tool"
             ],
             "type": "other"
           }
         },
-        "id": "xy-edge__SQLComponent-zzeoI{œdataTypeœ:œSQLComponentœ,œidœ:œSQLComponent-zzeoIœ,œnameœ:œcomponent_as_toolœ,œoutput_typesœ:[œToolœ]}-Agent-onEDn{œfieldNameœ:œtoolsœ,œidœ:œAgent-onEDnœ,œinputTypesœ:[œToolœ],œtypeœ:œotherœ}",
+        "id": "reactflow__edge-SQLComponent-QAqgd{œdataTypeœ:œSQLComponentœ,œidœ:œSQLComponent-QAqgdœ,œnameœ:œcomponent_as_toolœ,œoutput_typesœ:[œToolœ]}-Agent-So5p7{œfieldNameœ:œtoolsœ,œidœ:œAgent-So5p7œ,œinputTypesœ:[œToolœ],œtypeœ:œotherœ}",
         "selected": false,
-        "source": "SQLComponent-zzeoI",
-        "sourceHandle": "{œdataTypeœ:œSQLComponentœ,œidœ:œSQLComponent-zzeoIœ,œnameœ:œcomponent_as_toolœ,œoutput_typesœ:[œToolœ]}",
-        "target": "Agent-onEDn",
-        "targetHandle": "{œfieldNameœ:œtoolsœ,œidœ:œAgent-onEDnœ,œinputTypesœ:[œToolœ],œtypeœ:œotherœ}"
+        "source": "SQLComponent-QAqgd",
+        "sourceHandle": "{œdataTypeœ:œSQLComponentœ,œidœ:œSQLComponent-QAqgdœ,œnameœ:œcomponent_as_toolœ,œoutput_typesœ:[œToolœ]}",
+        "target": "Agent-So5p7",
+        "targetHandle": "{œfieldNameœ:œtoolsœ,œidœ:œAgent-So5p7œ,œinputTypesœ:[œToolœ],œtypeœ:œotherœ}"
       },
       {
         "animated": false,
@@ -179,7 +179,7 @@
         "data": {
           "sourceHandle": {
             "dataType": "ComposioGmailAPIComponent",
-            "id": "ComposioGmailAPIComponent-1KEwL",
+            "id": "ComposioGmailAPIComponent-OgYly",
             "name": "component_as_tool",
             "output_types": [
               "Tool"
@@ -187,19 +187,19 @@
           },
           "targetHandle": {
             "fieldName": "tools",
-            "id": "Agent-1BPLT",
+            "id": "Agent-iLW32",
             "inputTypes": [
               "Tool"
             ],
             "type": "other"
           }
         },
-        "id": "xy-edge__ComposioGmailAPIComponent-1KEwL{œdataTypeœ:œComposioGmailAPIComponentœ,œidœ:œComposioGmailAPIComponent-1KEwLœ,œnameœ:œcomponent_as_toolœ,œoutput_typesœ:[œToolœ]}-Agent-1BPLT{œfieldNameœ:œtoolsœ,œidœ:œAgent-1BPLTœ,œinputTypesœ:[œToolœ],œtypeœ:œotherœ}",
+        "id": "reactflow__edge-ComposioGmailAPIComponent-OgYly{œdataTypeœ:œComposioGmailAPIComponentœ,œidœ:œComposioGmailAPIComponent-OgYlyœ,œnameœ:œcomponent_as_toolœ,œoutput_typesœ:[œToolœ]}-Agent-iLW32{œfieldNameœ:œtoolsœ,œidœ:œAgent-iLW32œ,œinputTypesœ:[œToolœ],œtypeœ:œotherœ}",
         "selected": false,
-        "source": "ComposioGmailAPIComponent-1KEwL",
-        "sourceHandle": "{œdataTypeœ:œComposioGmailAPIComponentœ,œidœ:œComposioGmailAPIComponent-1KEwLœ,œnameœ:œcomponent_as_toolœ,œoutput_typesœ:[œToolœ]}",
-        "target": "Agent-1BPLT",
-        "targetHandle": "{œfieldNameœ:œtoolsœ,œidœ:œAgent-1BPLTœ,œinputTypesœ:[œToolœ],œtypeœ:œotherœ}"
+        "source": "ComposioGmailAPIComponent-OgYly",
+        "sourceHandle": "{œdataTypeœ:œComposioGmailAPIComponentœ,œidœ:œComposioGmailAPIComponent-OgYlyœ,œnameœ:œcomponent_as_toolœ,œoutput_typesœ:[œToolœ]}",
+        "target": "Agent-iLW32",
+        "targetHandle": "{œfieldNameœ:œtoolsœ,œidœ:œAgent-iLW32œ,œinputTypesœ:[œToolœ],œtypeœ:œotherœ}"
       },
       {
         "animated": false,
@@ -207,7 +207,7 @@
         "data": {
           "sourceHandle": {
             "dataType": "CreateSupportRequest",
-            "id": "CreateSupportRequest-cR8aT",
+            "id": "CreateSupportRequest-WQaY1",
             "name": "component_as_tool",
             "output_types": [
               "Tool"
@@ -215,19 +215,19 @@
           },
           "targetHandle": {
             "fieldName": "tools",
-            "id": "Agent-1BPLT",
+            "id": "Agent-iLW32",
             "inputTypes": [
               "Tool"
             ],
             "type": "other"
           }
         },
-        "id": "xy-edge__CreateSupportRequest-cR8aT{œdataTypeœ:œCreateSupportRequestœ,œidœ:œCreateSupportRequest-cR8aTœ,œnameœ:œcomponent_as_toolœ,œoutput_typesœ:[œToolœ]}-Agent-1BPLT{œfieldNameœ:œtoolsœ,œidœ:œAgent-1BPLTœ,œinputTypesœ:[œToolœ],œtypeœ:œotherœ}",
+        "id": "reactflow__edge-CreateSupportRequest-WQaY1{œdataTypeœ:œCreateSupportRequestœ,œidœ:œCreateSupportRequest-WQaY1œ,œnameœ:œcomponent_as_toolœ,œoutput_typesœ:[œToolœ]}-Agent-iLW32{œfieldNameœ:œtoolsœ,œidœ:œAgent-iLW32œ,œinputTypesœ:[œToolœ],œtypeœ:œotherœ}",
         "selected": false,
-        "source": "CreateSupportRequest-cR8aT",
-        "sourceHandle": "{œdataTypeœ:œCreateSupportRequestœ,œidœ:œCreateSupportRequest-cR8aTœ,œnameœ:œcomponent_as_toolœ,œoutput_typesœ:[œToolœ]}",
-        "target": "Agent-1BPLT",
-        "targetHandle": "{œfieldNameœ:œtoolsœ,œidœ:œAgent-1BPLTœ,œinputTypesœ:[œToolœ],œtypeœ:œotherœ}"
+        "source": "CreateSupportRequest-WQaY1",
+        "sourceHandle": "{œdataTypeœ:œCreateSupportRequestœ,œidœ:œCreateSupportRequest-WQaY1œ,œnameœ:œcomponent_as_toolœ,œoutput_typesœ:[œToolœ]}",
+        "target": "Agent-iLW32",
+        "targetHandle": "{œfieldNameœ:œtoolsœ,œidœ:œAgent-iLW32œ,œinputTypesœ:[œToolœ],œtypeœ:œotherœ}"
       },
       {
         "animated": false,
@@ -235,7 +235,7 @@
         "data": {
           "sourceHandle": {
             "dataType": "UpdateSupportRequest",
-            "id": "UpdateSupportRequest-uP4dK",
+            "id": "UpdateSupportRequest-Vt2am",
             "name": "component_as_tool",
             "output_types": [
               "Tool"
@@ -243,25 +243,25 @@
           },
           "targetHandle": {
             "fieldName": "tools",
-            "id": "Agent-1BPLT",
+            "id": "Agent-iLW32",
             "inputTypes": [
               "Tool"
             ],
             "type": "other"
           }
         },
-        "id": "xy-edge__UpdateSupportRequest-uP4dK{œdataTypeœ:œUpdateSupportRequestœ,œidœ:œUpdateSupportRequest-uP4dKœ,œnameœ:œcomponent_as_toolœ,œoutput_typesœ:[œToolœ]}-Agent-1BPLT{œfieldNameœ:œtoolsœ,œidœ:œAgent-1BPLTœ,œinputTypesœ:[œToolœ],œtypeœ:œotherœ}",
+        "id": "reactflow__edge-UpdateSupportRequest-Vt2am{œdataTypeœ:œUpdateSupportRequestœ,œidœ:œUpdateSupportRequest-Vt2amœ,œnameœ:œcomponent_as_toolœ,œoutput_typesœ:[œToolœ]}-Agent-iLW32{œfieldNameœ:œtoolsœ,œidœ:œAgent-iLW32œ,œinputTypesœ:[œToolœ],œtypeœ:œotherœ}",
         "selected": false,
-        "source": "UpdateSupportRequest-uP4dK",
-        "sourceHandle": "{œdataTypeœ:œUpdateSupportRequestœ,œidœ:œUpdateSupportRequest-uP4dKœ,œnameœ:œcomponent_as_toolœ,œoutput_typesœ:[œToolœ]}",
-        "target": "Agent-1BPLT",
-        "targetHandle": "{œfieldNameœ:œtoolsœ,œidœ:œAgent-1BPLTœ,œinputTypesœ:[œToolœ],œtypeœ:œotherœ}"
+        "source": "UpdateSupportRequest-Vt2am",
+        "sourceHandle": "{œdataTypeœ:œUpdateSupportRequestœ,œidœ:œUpdateSupportRequest-Vt2amœ,œnameœ:œcomponent_as_toolœ,œoutput_typesœ:[œToolœ]}",
+        "target": "Agent-iLW32",
+        "targetHandle": "{œfieldNameœ:œtoolsœ,œidœ:œAgent-iLW32œ,œinputTypesœ:[œToolœ],œtypeœ:œotherœ}"
       }
     ],
     "nodes": [
       {
         "data": {
-          "id": "ChatInput-3dQcO",
+          "id": "ChatInput-BM6m3",
           "node": {
             "base_classes": [
               "Message"
@@ -550,7 +550,7 @@
           "type": "ChatInput"
         },
         "dragging": false,
-        "id": "ChatInput-3dQcO",
+        "id": "ChatInput-BM6m3",
         "position": {
           "x": -425.2876331238381,
           "y": 46.93373936590913
@@ -561,7 +561,7 @@
       {
         "data": {
           "_connectionMode": false,
-          "id": "Agent-H4yKp",
+          "id": "Agent-ahRQD",
           "node": {
             "base_classes": [
               "Data",
@@ -596,7 +596,7 @@
             ],
             "frozen": false,
             "icon": "bot",
-            "last_updated": "2026-11-27T13:47:29.379Z",
+            "last_updated": "2026-11-28T15:25:11.570Z",
             "legacy": false,
             "lf_version": "1.13.4",
             "metadata": {
@@ -670,11 +670,11 @@
             "template": {
               "_frontend_node_flow_id": {
                 "input_types": [],
-                "value": "1f7962a3-07b6-45f5-b2c7-d8cab2ba5fb3"
+                "value": "6328dd32-e31c-41c8-a007-688e771d20c5"
               },
               "_frontend_node_folder_id": {
                 "input_types": [],
-                "value": "c724e27a-8f4c-4e05-af40-8f696d7bf79a"
+                "value": "919e8ea3-c3c3-441b-9305-cf86554ea4d9"
               },
               "_type": "Component",
               "add_calculator_tool": {
@@ -997,10 +997,10 @@
                       "model_name_param": "model",
                       "reasoning": true,
                       "reasoning_models": [
-                        "claude-haiku-5-5"
+                        "claude-sonnet-5-5"
                       ]
                     },
-                    "name": "claude-haiku-5-5",
+                    "name": "claude-sonnet-5-5",
                     "provider": "Anthropic"
                   },
                   {
@@ -1014,10 +1014,10 @@
                       "model_name_param": "model",
                       "reasoning": true,
                       "reasoning_models": [
-                        "claude-sonnet-5"
+                        "claude-opus-4-5"
                       ]
                     },
-                    "name": "claude-sonnet-5",
+                    "name": "claude-opus-4-5",
                     "provider": "Anthropic"
                   },
                   {
@@ -1038,101 +1038,6 @@
                     "provider": "Anthropic"
                   },
                   {
-                    "category": "Anthropic",
-                    "icon": "Anthropic",
-                    "metadata": {
-                      "api_key_param": "api_key",
-                      "context_length": 128000,
-                      "max_tokens_field_name": "max_tokens",
-                      "model_class": "ChatAnthropic",
-                      "model_name_param": "model",
-                      "reasoning": true,
-                      "reasoning_models": [
-                        "claude-sonnet-4-5"
-                      ]
-                    },
-                    "name": "claude-sonnet-4-5",
-                    "provider": "Anthropic"
-                  },
-                  {
-                    "category": "OpenAI",
-                    "icon": "OpenAI",
-                    "metadata": {
-                      "api_key_param": "api_key",
-                      "context_length": 128000,
-                      "max_tokens_field_name": "max_tokens",
-                      "model_class": "ChatOpenAI",
-                      "model_name_param": "model"
-                    },
-                    "name": "gpt-4o-mini-transcribe-2025-12-15",
-                    "provider": "OpenAI"
-                  },
-                  {
-                    "category": "OpenAI",
-                    "icon": "OpenAI",
-                    "metadata": {
-                      "api_key_param": "api_key",
-                      "context_length": 128000,
-                      "max_tokens_field_name": "max_tokens",
-                      "model_class": "ChatOpenAI",
-                      "model_name_param": "model"
-                    },
-                    "name": "gpt-5-2025-08-07",
-                    "provider": "OpenAI"
-                  },
-                  {
-                    "category": "OpenAI",
-                    "icon": "OpenAI",
-                    "metadata": {
-                      "api_key_param": "api_key",
-                      "context_length": 128000,
-                      "max_tokens_field_name": "max_tokens",
-                      "model_class": "ChatOpenAI",
-                      "model_name_param": "model"
-                    },
-                    "name": "tts-1-1106",
-                    "provider": "OpenAI"
-                  },
-                  {
-                    "category": "OpenAI",
-                    "icon": "OpenAI",
-                    "metadata": {
-                      "api_key_param": "api_key",
-                      "context_length": 128000,
-                      "max_tokens_field_name": "max_tokens",
-                      "model_class": "ChatOpenAI",
-                      "model_name_param": "model"
-                    },
-                    "name": "gpt-5.5-pro",
-                    "provider": "OpenAI"
-                  },
-                  {
-                    "category": "OpenAI",
-                    "icon": "OpenAI",
-                    "metadata": {
-                      "api_key_param": "api_key",
-                      "context_length": 128000,
-                      "max_tokens_field_name": "max_tokens",
-                      "model_class": "ChatOpenAI",
-                      "model_name_param": "model"
-                    },
-                    "name": "gpt-5-pro-2025-10-06",
-                    "provider": "OpenAI"
-                  },
-                  {
-                    "category": "OpenAI",
-                    "icon": "OpenAI",
-                    "metadata": {
-                      "api_key_param": "api_key",
-                      "context_length": 128000,
-                      "max_tokens_field_name": "max_tokens",
-                      "model_class": "ChatOpenAI",
-                      "model_name_param": "model"
-                    },
-                    "name": "gpt-5-nano",
-                    "provider": "OpenAI"
-                  },
-                  {
                     "category": "Google Generative AI",
                     "icon": "GoogleGenerativeAI",
                     "metadata": {
@@ -1143,10 +1048,10 @@
                       "model_name_param": "model",
                       "reasoning": true,
                       "reasoning_models": [
-                        "gemma-4-26b-a4b-it"
+                        "gemini-4-neon"
                       ]
                     },
-                    "name": "gemma-4-26b-a4b-it",
+                    "name": "gemini-4-neon",
                     "provider": "Google Generative AI"
                   },
                   {
@@ -1160,10 +1065,10 @@
                       "model_name_param": "model",
                       "reasoning": true,
                       "reasoning_models": [
-                        "gemini-2.5-flash-lite"
+                        "gemini-4-hydrogen"
                       ]
                     },
-                    "name": "gemini-2.5-flash-lite",
+                    "name": "gemini-4-hydrogen",
                     "provider": "Google Generative AI"
                   },
                   {
@@ -1177,10 +1082,44 @@
                       "model_name_param": "model",
                       "reasoning": true,
                       "reasoning_models": [
-                        "gemini-2.5-flash"
+                        "gemini-4-carbon"
                       ]
                     },
-                    "name": "gemini-2.5-flash",
+                    "name": "gemini-4-carbon",
+                    "provider": "Google Generative AI"
+                  },
+                  {
+                    "category": "Google Generative AI",
+                    "icon": "GoogleGenerativeAI",
+                    "metadata": {
+                      "api_key_param": "google_api_key",
+                      "context_length": 128000,
+                      "max_tokens_field_name": "max_output_tokens",
+                      "model_class": "ChatGoogleGenerativeAIFixed",
+                      "model_name_param": "model",
+                      "reasoning": true,
+                      "reasoning_models": [
+                        "gemini-4-argon"
+                      ]
+                    },
+                    "name": "gemini-4-argon",
+                    "provider": "Google Generative AI"
+                  },
+                  {
+                    "category": "Google Generative AI",
+                    "icon": "GoogleGenerativeAI",
+                    "metadata": {
+                      "api_key_param": "google_api_key",
+                      "context_length": 128000,
+                      "max_tokens_field_name": "max_output_tokens",
+                      "model_class": "ChatGoogleGenerativeAIFixed",
+                      "model_name_param": "model",
+                      "reasoning": true,
+                      "reasoning_models": [
+                        "gemini-3.8-flash"
+                      ]
+                    },
+                    "name": "gemini-3.8-flash",
                     "provider": "Google Generative AI"
                   }
                 ],
@@ -1197,15 +1136,15 @@
                 "type": "model",
                 "value": [
                   {
-                    "icon": "GoogleGenerativeAI",
+                    "icon": "Anthropic",
                     "metadata": {
-                      "context_window": 1048576,
-                      "cost_per_million_in": 0.3,
-                      "cost_per_million_out": 2.5,
-                      "created": 1750118400,
-                      "default": false,
+                      "context_window": 1000000,
+                      "cost_per_million_in": 2,
+                      "cost_per_million_out": 10,
+                      "created": 1790553600,
+                      "default": true,
                       "deprecated": false,
-                      "icon": "GoogleGenerativeAI",
+                      "icon": "Anthropic",
                       "model_type": "llm",
                       "not_supported": false,
                       "preview": false,
@@ -1214,8 +1153,8 @@
                       "tool_calling": true,
                       "vision": true
                     },
-                    "name": "gemini-2.5-flash",
-                    "provider": "Google Generative AI"
+                    "name": "claude-sonnet-5-5",
+                    "provider": "Anthropic"
                   }
                 ]
               },
@@ -1416,7 +1355,7 @@
           "type": "Agent"
         },
         "dragging": false,
-        "id": "Agent-H4yKp",
+        "id": "Agent-ahRQD",
         "position": {
           "x": -80.69913738727959,
           "y": -143.68123814913224
@@ -1427,7 +1366,7 @@
       {
         "data": {
           "_connectionMode": false,
-          "id": "Agent-onEDn",
+          "id": "Agent-So5p7",
           "node": {
             "base_classes": [
               "Data",
@@ -1462,7 +1401,7 @@
             ],
             "frozen": false,
             "icon": "bot",
-            "last_updated": "2026-11-27T13:47:29.388Z",
+            "last_updated": "2026-11-28T15:25:11.574Z",
             "legacy": false,
             "lf_version": "1.13.4",
             "metadata": {
@@ -1517,11 +1456,11 @@
             "template": {
               "_frontend_node_flow_id": {
                 "input_types": [],
-                "value": "1f7962a3-07b6-45f5-b2c7-d8cab2ba5fb3"
+                "value": "6328dd32-e31c-41c8-a007-688e771d20c5"
               },
               "_frontend_node_folder_id": {
                 "input_types": [],
-                "value": "c724e27a-8f4c-4e05-af40-8f696d7bf79a"
+                "value": "919e8ea3-c3c3-441b-9305-cf86554ea4d9"
               },
               "_type": "Component",
               "add_calculator_tool": {
@@ -1844,10 +1783,10 @@
                       "model_name_param": "model",
                       "reasoning": true,
                       "reasoning_models": [
-                        "claude-haiku-5-5"
+                        "claude-sonnet-5-5"
                       ]
                     },
-                    "name": "claude-haiku-5-5",
+                    "name": "claude-sonnet-5-5",
                     "provider": "Anthropic"
                   },
                   {
@@ -1861,10 +1800,10 @@
                       "model_name_param": "model",
                       "reasoning": true,
                       "reasoning_models": [
-                        "claude-sonnet-5"
+                        "claude-opus-4-5"
                       ]
                     },
-                    "name": "claude-sonnet-5",
+                    "name": "claude-opus-4-5",
                     "provider": "Anthropic"
                   },
                   {
@@ -1885,101 +1824,6 @@
                     "provider": "Anthropic"
                   },
                   {
-                    "category": "Anthropic",
-                    "icon": "Anthropic",
-                    "metadata": {
-                      "api_key_param": "api_key",
-                      "context_length": 128000,
-                      "max_tokens_field_name": "max_tokens",
-                      "model_class": "ChatAnthropic",
-                      "model_name_param": "model",
-                      "reasoning": true,
-                      "reasoning_models": [
-                        "claude-sonnet-4-5"
-                      ]
-                    },
-                    "name": "claude-sonnet-4-5",
-                    "provider": "Anthropic"
-                  },
-                  {
-                    "category": "OpenAI",
-                    "icon": "OpenAI",
-                    "metadata": {
-                      "api_key_param": "api_key",
-                      "context_length": 128000,
-                      "max_tokens_field_name": "max_tokens",
-                      "model_class": "ChatOpenAI",
-                      "model_name_param": "model"
-                    },
-                    "name": "gpt-5",
-                    "provider": "OpenAI"
-                  },
-                  {
-                    "category": "OpenAI",
-                    "icon": "OpenAI",
-                    "metadata": {
-                      "api_key_param": "api_key",
-                      "context_length": 128000,
-                      "max_tokens_field_name": "max_tokens",
-                      "model_class": "ChatOpenAI",
-                      "model_name_param": "model"
-                    },
-                    "name": "gpt-4o",
-                    "provider": "OpenAI"
-                  },
-                  {
-                    "category": "OpenAI",
-                    "icon": "OpenAI",
-                    "metadata": {
-                      "api_key_param": "api_key",
-                      "context_length": 128000,
-                      "max_tokens_field_name": "max_tokens",
-                      "model_class": "ChatOpenAI",
-                      "model_name_param": "model"
-                    },
-                    "name": "gpt-4o-mini-transcribe",
-                    "provider": "OpenAI"
-                  },
-                  {
-                    "category": "OpenAI",
-                    "icon": "OpenAI",
-                    "metadata": {
-                      "api_key_param": "api_key",
-                      "context_length": 128000,
-                      "max_tokens_field_name": "max_tokens",
-                      "model_class": "ChatOpenAI",
-                      "model_name_param": "model"
-                    },
-                    "name": "gpt-image-2-2026-04-21",
-                    "provider": "OpenAI"
-                  },
-                  {
-                    "category": "OpenAI",
-                    "icon": "OpenAI",
-                    "metadata": {
-                      "api_key_param": "api_key",
-                      "context_length": 128000,
-                      "max_tokens_field_name": "max_tokens",
-                      "model_class": "ChatOpenAI",
-                      "model_name_param": "model"
-                    },
-                    "name": "gpt-4o-mini-tts-2025-12-15",
-                    "provider": "OpenAI"
-                  },
-                  {
-                    "category": "OpenAI",
-                    "icon": "OpenAI",
-                    "metadata": {
-                      "api_key_param": "api_key",
-                      "context_length": 128000,
-                      "max_tokens_field_name": "max_tokens",
-                      "model_class": "ChatOpenAI",
-                      "model_name_param": "model"
-                    },
-                    "name": "gpt-5-nano",
-                    "provider": "OpenAI"
-                  },
-                  {
                     "category": "Google Generative AI",
                     "icon": "GoogleGenerativeAI",
                     "metadata": {
@@ -1990,10 +1834,10 @@
                       "model_name_param": "model",
                       "reasoning": true,
                       "reasoning_models": [
-                        "gemma-4-26b-a4b-it"
+                        "gemini-4-neon"
                       ]
                     },
-                    "name": "gemma-4-26b-a4b-it",
+                    "name": "gemini-4-neon",
                     "provider": "Google Generative AI"
                   },
                   {
@@ -2007,10 +1851,10 @@
                       "model_name_param": "model",
                       "reasoning": true,
                       "reasoning_models": [
-                        "gemini-2.5-flash-lite"
+                        "gemini-4-hydrogen"
                       ]
                     },
-                    "name": "gemini-2.5-flash-lite",
+                    "name": "gemini-4-hydrogen",
                     "provider": "Google Generative AI"
                   },
                   {
@@ -2024,10 +1868,44 @@
                       "model_name_param": "model",
                       "reasoning": true,
                       "reasoning_models": [
-                        "gemini-2.5-flash"
+                        "gemini-4-carbon"
                       ]
                     },
-                    "name": "gemini-2.5-flash",
+                    "name": "gemini-4-carbon",
+                    "provider": "Google Generative AI"
+                  },
+                  {
+                    "category": "Google Generative AI",
+                    "icon": "GoogleGenerativeAI",
+                    "metadata": {
+                      "api_key_param": "google_api_key",
+                      "context_length": 128000,
+                      "max_tokens_field_name": "max_output_tokens",
+                      "model_class": "ChatGoogleGenerativeAIFixed",
+                      "model_name_param": "model",
+                      "reasoning": true,
+                      "reasoning_models": [
+                        "gemini-4-argon"
+                      ]
+                    },
+                    "name": "gemini-4-argon",
+                    "provider": "Google Generative AI"
+                  },
+                  {
+                    "category": "Google Generative AI",
+                    "icon": "GoogleGenerativeAI",
+                    "metadata": {
+                      "api_key_param": "google_api_key",
+                      "context_length": 128000,
+                      "max_tokens_field_name": "max_output_tokens",
+                      "model_class": "ChatGoogleGenerativeAIFixed",
+                      "model_name_param": "model",
+                      "reasoning": true,
+                      "reasoning_models": [
+                        "gemini-3.8-flash"
+                      ]
+                    },
+                    "name": "gemini-3.8-flash",
                     "provider": "Google Generative AI"
                   }
                 ],
@@ -2044,15 +1922,15 @@
                 "type": "model",
                 "value": [
                   {
-                    "icon": "GoogleGenerativeAI",
+                    "icon": "Anthropic",
                     "metadata": {
-                      "context_window": 1048576,
-                      "cost_per_million_in": 0.3,
-                      "cost_per_million_out": 2.5,
-                      "created": 1750118400,
+                      "context_window": 200000,
+                      "cost_per_million_in": 1,
+                      "cost_per_million_out": 5,
+                      "created": 1760486400,
                       "default": false,
                       "deprecated": false,
-                      "icon": "GoogleGenerativeAI",
+                      "icon": "Anthropic",
                       "model_type": "llm",
                       "not_supported": false,
                       "preview": false,
@@ -2061,8 +1939,8 @@
                       "tool_calling": true,
                       "vision": true
                     },
-                    "name": "gemini-2.5-flash",
-                    "provider": "Google Generative AI"
+                    "name": "claude-haiku-4-5",
+                    "provider": "Anthropic"
                   }
                 ]
               },
@@ -2326,10 +2204,10 @@
           "type": "Agent"
         },
         "dragging": false,
-        "id": "Agent-onEDn",
+        "id": "Agent-So5p7",
         "position": {
-          "x": 220.2754152347419,
-          "y": 398.7945964981155
+          "x": 269.8209835363302,
+          "y": 407.8028816438588
         },
         "selected": false,
         "type": "genericNode"
@@ -2337,7 +2215,7 @@
       {
         "data": {
           "_connectionMode": false,
-          "id": "Agent-1BPLT",
+          "id": "Agent-iLW32",
           "node": {
             "base_classes": [
               "Data",
@@ -2372,7 +2250,7 @@
             ],
             "frozen": false,
             "icon": "bot",
-            "last_updated": "2026-11-27T13:52:23.730Z",
+            "last_updated": "2026-11-28T15:25:11.577Z",
             "legacy": false,
             "lf_version": "1.13.4",
             "metadata": {
@@ -2407,7 +2285,7 @@
               {
                 "allows_loop": false,
                 "cache": true,
-                "display_name": "Toolset",
+                "display_name": "Response",
                 "group_outputs": false,
                 "hidden": null,
                 "loop_types": null,
@@ -2426,10 +2304,12 @@
             "pinned": false,
             "template": {
               "_frontend_node_flow_id": {
-                "value": "1f7962a3-07b6-45f5-b2c7-d8cab2ba5fb3"
+                "input_types": [],
+                "value": "6328dd32-e31c-41c8-a007-688e771d20c5"
               },
               "_frontend_node_folder_id": {
-                "value": "c724e27a-8f4c-4e05-af40-8f696d7bf79a"
+                "input_types": [],
+                "value": "919e8ea3-c3c3-441b-9305-cf86554ea4d9"
               },
               "_type": "Component",
               "add_calculator_tool": {
@@ -2482,7 +2362,7 @@
                 "api_editable": false,
                 "display_name": "API Key",
                 "dynamic": false,
-                "info": "Falls back to GOOGLE_API_KEY environment variable",
+                "info": "Overrides global provider settings. Leave blank to use your pre-configured API Key.",
                 "input_types": [],
                 "load_from_db": false,
                 "name": "api_key",
@@ -2655,7 +2535,7 @@
                 "type": "str",
                 "value": ""
               },
-              "is_refresh": false,
+              "is_refresh": true,
               "max_iterations": {
                 "_input_type": "IntInput",
                 "advanced": true,
@@ -2752,10 +2632,10 @@
                       "model_name_param": "model",
                       "reasoning": true,
                       "reasoning_models": [
-                        "claude-haiku-5-5"
+                        "claude-sonnet-5-5"
                       ]
                     },
-                    "name": "claude-haiku-5-5",
+                    "name": "claude-sonnet-5-5",
                     "provider": "Anthropic"
                   },
                   {
@@ -2769,10 +2649,10 @@
                       "model_name_param": "model",
                       "reasoning": true,
                       "reasoning_models": [
-                        "claude-sonnet-5"
+                        "claude-opus-4-5"
                       ]
                     },
-                    "name": "claude-sonnet-5",
+                    "name": "claude-opus-4-5",
                     "provider": "Anthropic"
                   },
                   {
@@ -2793,101 +2673,6 @@
                     "provider": "Anthropic"
                   },
                   {
-                    "category": "Anthropic",
-                    "icon": "Anthropic",
-                    "metadata": {
-                      "api_key_param": "api_key",
-                      "context_length": 128000,
-                      "max_tokens_field_name": "max_tokens",
-                      "model_class": "ChatAnthropic",
-                      "model_name_param": "model",
-                      "reasoning": true,
-                      "reasoning_models": [
-                        "claude-sonnet-4-5"
-                      ]
-                    },
-                    "name": "claude-sonnet-4-5",
-                    "provider": "Anthropic"
-                  },
-                  {
-                    "category": "OpenAI",
-                    "icon": "OpenAI",
-                    "metadata": {
-                      "api_key_param": "api_key",
-                      "context_length": 128000,
-                      "max_tokens_field_name": "max_tokens",
-                      "model_class": "ChatOpenAI",
-                      "model_name_param": "model"
-                    },
-                    "name": "gpt-4o-mini-transcribe-2025-12-15",
-                    "provider": "OpenAI"
-                  },
-                  {
-                    "category": "OpenAI",
-                    "icon": "OpenAI",
-                    "metadata": {
-                      "api_key_param": "api_key",
-                      "context_length": 128000,
-                      "max_tokens_field_name": "max_tokens",
-                      "model_class": "ChatOpenAI",
-                      "model_name_param": "model"
-                    },
-                    "name": "gpt-5-2025-08-07",
-                    "provider": "OpenAI"
-                  },
-                  {
-                    "category": "OpenAI",
-                    "icon": "OpenAI",
-                    "metadata": {
-                      "api_key_param": "api_key",
-                      "context_length": 128000,
-                      "max_tokens_field_name": "max_tokens",
-                      "model_class": "ChatOpenAI",
-                      "model_name_param": "model"
-                    },
-                    "name": "tts-1-1106",
-                    "provider": "OpenAI"
-                  },
-                  {
-                    "category": "OpenAI",
-                    "icon": "OpenAI",
-                    "metadata": {
-                      "api_key_param": "api_key",
-                      "context_length": 128000,
-                      "max_tokens_field_name": "max_tokens",
-                      "model_class": "ChatOpenAI",
-                      "model_name_param": "model"
-                    },
-                    "name": "gpt-5.5-pro",
-                    "provider": "OpenAI"
-                  },
-                  {
-                    "category": "OpenAI",
-                    "icon": "OpenAI",
-                    "metadata": {
-                      "api_key_param": "api_key",
-                      "context_length": 128000,
-                      "max_tokens_field_name": "max_tokens",
-                      "model_class": "ChatOpenAI",
-                      "model_name_param": "model"
-                    },
-                    "name": "gpt-5-pro-2025-10-06",
-                    "provider": "OpenAI"
-                  },
-                  {
-                    "category": "OpenAI",
-                    "icon": "OpenAI",
-                    "metadata": {
-                      "api_key_param": "api_key",
-                      "context_length": 128000,
-                      "max_tokens_field_name": "max_tokens",
-                      "model_class": "ChatOpenAI",
-                      "model_name_param": "model"
-                    },
-                    "name": "gpt-5-nano",
-                    "provider": "OpenAI"
-                  },
-                  {
                     "category": "Google Generative AI",
                     "icon": "GoogleGenerativeAI",
                     "metadata": {
@@ -2898,10 +2683,10 @@
                       "model_name_param": "model",
                       "reasoning": true,
                       "reasoning_models": [
-                        "gemma-4-26b-a4b-it"
+                        "gemini-4-neon"
                       ]
                     },
-                    "name": "gemma-4-26b-a4b-it",
+                    "name": "gemini-4-neon",
                     "provider": "Google Generative AI"
                   },
                   {
@@ -2915,10 +2700,10 @@
                       "model_name_param": "model",
                       "reasoning": true,
                       "reasoning_models": [
-                        "gemini-2.5-flash-lite"
+                        "gemini-4-hydrogen"
                       ]
                     },
-                    "name": "gemini-2.5-flash-lite",
+                    "name": "gemini-4-hydrogen",
                     "provider": "Google Generative AI"
                   },
                   {
@@ -2932,10 +2717,44 @@
                       "model_name_param": "model",
                       "reasoning": true,
                       "reasoning_models": [
-                        "gemini-2.5-flash"
+                        "gemini-4-carbon"
                       ]
                     },
-                    "name": "gemini-2.5-flash",
+                    "name": "gemini-4-carbon",
+                    "provider": "Google Generative AI"
+                  },
+                  {
+                    "category": "Google Generative AI",
+                    "icon": "GoogleGenerativeAI",
+                    "metadata": {
+                      "api_key_param": "google_api_key",
+                      "context_length": 128000,
+                      "max_tokens_field_name": "max_output_tokens",
+                      "model_class": "ChatGoogleGenerativeAIFixed",
+                      "model_name_param": "model",
+                      "reasoning": true,
+                      "reasoning_models": [
+                        "gemini-4-argon"
+                      ]
+                    },
+                    "name": "gemini-4-argon",
+                    "provider": "Google Generative AI"
+                  },
+                  {
+                    "category": "Google Generative AI",
+                    "icon": "GoogleGenerativeAI",
+                    "metadata": {
+                      "api_key_param": "google_api_key",
+                      "context_length": 128000,
+                      "max_tokens_field_name": "max_output_tokens",
+                      "model_class": "ChatGoogleGenerativeAIFixed",
+                      "model_name_param": "model",
+                      "reasoning": true,
+                      "reasoning_models": [
+                        "gemini-3.8-flash"
+                      ]
+                    },
+                    "name": "gemini-3.8-flash",
                     "provider": "Google Generative AI"
                   }
                 ],
@@ -2952,15 +2771,15 @@
                 "type": "model",
                 "value": [
                   {
-                    "icon": "GoogleGenerativeAI",
+                    "icon": "Anthropic",
                     "metadata": {
-                      "context_window": 1048576,
-                      "cost_per_million_in": 0.3,
-                      "cost_per_million_out": 2.5,
-                      "created": 1750118400,
+                      "context_window": 200000,
+                      "cost_per_million_in": 1,
+                      "cost_per_million_out": 5,
+                      "created": 1760486400,
                       "default": false,
                       "deprecated": false,
-                      "icon": "GoogleGenerativeAI",
+                      "icon": "Anthropic",
                       "model_type": "llm",
                       "not_supported": false,
                       "preview": false,
@@ -2969,8 +2788,8 @@
                       "tool_calling": true,
                       "vision": true
                     },
-                    "name": "gemini-2.5-flash",
-                    "provider": "Google Generative AI"
+                    "name": "claude-haiku-4-5",
+                    "provider": "Anthropic"
                   }
                 ]
               },
@@ -3234,17 +3053,17 @@
           "type": "Agent"
         },
         "dragging": false,
-        "id": "Agent-1BPLT",
+        "id": "Agent-iLW32",
         "position": {
           "x": -370.3830734619442,
           "y": 414.3719457330831
         },
-        "selected": true,
+        "selected": false,
         "type": "genericNode"
       },
       {
         "data": {
-          "id": "SQLComponent-zzeoI",
+          "id": "SQLComponent-QAqgd",
           "node": {
             "base_classes": [
               "Table"
@@ -3264,7 +3083,7 @@
             ],
             "frozen": false,
             "icon": "database",
-            "last_updated": "2026-11-27T13:51:34.568Z",
+            "last_updated": "2026-11-28T15:25:11.580Z",
             "legacy": false,
             "lf_version": "1.13.4",
             "metadata": {
@@ -3302,7 +3121,7 @@
               {
                 "allows_loop": false,
                 "cache": true,
-                "display_name": "Toolset",
+                "display_name": "Result Table",
                 "group_outputs": false,
                 "hidden": null,
                 "loop_types": null,
@@ -3321,10 +3140,10 @@
             "pinned": false,
             "template": {
               "_frontend_node_flow_id": {
-                "value": "1f7962a3-07b6-45f5-b2c7-d8cab2ba5fb3"
+                "value": "6328dd32-e31c-41c8-a007-688e771d20c5"
               },
               "_frontend_node_folder_id": {
-                "value": "c724e27a-8f4c-4e05-af40-8f696d7bf79a"
+                "value": "919e8ea3-c3c3-441b-9305-cf86554ea4d9"
               },
               "_type": "Component",
               "add_error": {
@@ -3496,11 +3315,11 @@
             },
             "tool_mode": true
           },
-          "showNode": false,
+          "showNode": true,
           "type": "SQLComponent"
         },
         "dragging": false,
-        "id": "SQLComponent-zzeoI",
+        "id": "SQLComponent-QAqgd",
         "position": {
           "x": 275.0453638781627,
           "y": 912.5620949489501
@@ -3510,7 +3329,7 @@
       },
       {
         "data": {
-          "id": "ChatOutput-YZVyu",
+          "id": "ChatOutput-s6Wrq",
           "node": {
             "base_classes": [
               "Message"
@@ -3806,7 +3625,7 @@
           "type": "ChatOutput"
         },
         "dragging": false,
-        "id": "ChatOutput-YZVyu",
+        "id": "ChatOutput-s6Wrq",
         "position": {
           "x": 682.723490514633,
           "y": 51.37566951114259
@@ -3816,7 +3635,7 @@
       },
       {
         "data": {
-          "id": "ComposioGmailAPIComponent-1KEwL",
+          "id": "ComposioGmailAPIComponent-OgYly",
           "node": {
             "base_classes": [
               "DataFrame"
@@ -3857,7 +3676,7 @@
             ],
             "frozen": false,
             "icon": "Gmail",
-            "last_updated": "2026-11-27T13:52:11.992Z",
+            "last_updated": "2026-11-28T15:25:11.584Z",
             "legacy": false,
             "lf_version": "1.13.4",
             "metadata": {
@@ -3899,11 +3718,11 @@
             "template": {
               "_frontend_node_flow_id": {
                 "input_types": [],
-                "value": "1f7962a3-07b6-45f5-b2c7-d8cab2ba5fb3"
+                "value": "6328dd32-e31c-41c8-a007-688e771d20c5"
               },
               "_frontend_node_folder_id": {
                 "input_types": [],
-                "value": "c724e27a-8f4c-4e05-af40-8f696d7bf79a"
+                "value": "919e8ea3-c3c3-441b-9305-cf86554ea4d9"
               },
               "_type": "Component",
               "access_token": {
@@ -4222,7 +4041,7 @@
                 "title_case": false,
                 "track_in_telemetry": false,
                 "type": "str",
-                "value": "COMPOSIO_API_KEY"
+                "value": "composio_api_keu"
               },
               "api_key_field": {
                 "_input_type": "SecretStrInput",
@@ -7317,21 +7136,21 @@
             },
             "tool_mode": true
           },
-          "showNode": false,
+          "showNode": true,
           "type": "ComposioGmailAPIComponent"
         },
         "dragging": false,
-        "id": "ComposioGmailAPIComponent-1KEwL",
+        "id": "ComposioGmailAPIComponent-OgYly",
         "position": {
-          "x": -672.9529645649972,
-          "y": 781.5014572786486
+          "x": -847.9696130269539,
+          "y": 350.2122708824665
         },
         "selected": false,
         "type": "genericNode"
       },
       {
         "data": {
-          "id": "FinalAnswerFilter-fx01",
+          "id": "FinalAnswerFilter-evw8K",
           "node": {
             "base_classes": [
               "Message"
@@ -7438,7 +7257,7 @@
           "type": "FinalAnswerFilter"
         },
         "dragging": false,
-        "id": "FinalAnswerFilter-fx01",
+        "id": "FinalAnswerFilter-evw8K",
         "position": {
           "x": 300.1711393497446,
           "y": 18.00717948803775
@@ -7448,7 +7267,7 @@
       },
       {
         "data": {
-          "id": "CreateSupportRequest-cR8aT",
+          "id": "CreateSupportRequest-WQaY1",
           "node": {
             "base_classes": [
               "Message"
@@ -7472,7 +7291,7 @@
             ],
             "frozen": false,
             "icon": "ticket-plus",
-            "last_updated": "2026-11-27T13:51:52.809Z",
+            "last_updated": "2026-11-28T15:25:11.586Z",
             "legacy": false,
             "lf_version": "1.13.4",
             "metadata": {
@@ -7518,10 +7337,10 @@
             "pinned": false,
             "template": {
               "_frontend_node_flow_id": {
-                "value": "1f7962a3-07b6-45f5-b2c7-d8cab2ba5fb3"
+                "value": "6328dd32-e31c-41c8-a007-688e771d20c5"
               },
               "_frontend_node_folder_id": {
-                "value": "c724e27a-8f4c-4e05-af40-8f696d7bf79a"
+                "value": "919e8ea3-c3c3-441b-9305-cf86554ea4d9"
               },
               "_type": "Component",
               "allowed_categories": {
@@ -7817,21 +7636,21 @@
             },
             "tool_mode": true
           },
-          "showNode": false,
+          "showNode": true,
           "type": "CreateSupportRequest"
         },
         "dragging": false,
-        "id": "CreateSupportRequest-cR8aT",
+        "id": "CreateSupportRequest-WQaY1",
         "position": {
-          "x": -664.2434289533734,
-          "y": 874.6697623228478
+          "x": -785.0152941479598,
+          "y": 829.1615232640181
         },
         "selected": false,
         "type": "genericNode"
       },
       {
         "data": {
-          "id": "UpdateSupportRequest-uP4dK",
+          "id": "UpdateSupportRequest-Vt2am",
           "node": {
             "base_classes": [
               "Message"
@@ -7852,7 +7671,7 @@
             ],
             "frozen": false,
             "icon": "ticket-check",
-            "last_updated": "2026-11-27T13:51:47.725Z",
+            "last_updated": "2026-11-28T15:25:11.587Z",
             "legacy": false,
             "lf_version": "1.13.4",
             "metadata": {
@@ -7898,10 +7717,10 @@
             "pinned": false,
             "template": {
               "_frontend_node_flow_id": {
-                "value": "1f7962a3-07b6-45f5-b2c7-d8cab2ba5fb3"
+                "value": "6328dd32-e31c-41c8-a007-688e771d20c5"
               },
               "_frontend_node_folder_id": {
-                "value": "c724e27a-8f4c-4e05-af40-8f696d7bf79a"
+                "value": "919e8ea3-c3c3-441b-9305-cf86554ea4d9"
               },
               "_type": "Component",
               "code": {
@@ -8102,31 +7921,31 @@
             },
             "tool_mode": true
           },
-          "showNode": false,
+          "showNode": true,
           "type": "UpdateSupportRequest"
         },
         "dragging": false,
-        "id": "UpdateSupportRequest-uP4dK",
+        "id": "UpdateSupportRequest-Vt2am",
         "position": {
-          "x": -661.4935564453849,
-          "y": 945.9721148366019
+          "x": -384.1372116611032,
+          "y": 966.0619577015078
         },
         "selected": false,
         "type": "genericNode"
       }
     ],
     "viewport": {
-      "x": 385.89307938308536,
-      "y": 190.96856014603668,
-      "zoom": 0.4597585345189383
+      "x": 594.0124167790152,
+      "y": -68.9353294911873,
+      "zoom": 0.5713251168956271
     }
   },
-  "description": "3-centric Agent multi system",
+  "description": "3-agent customer support flow: the Orchestrator routes each request, the Analysis Agent queries the support database (SQL), and the Response Agent replies and runs confirmed actions (Gmail, create/update tickets).",
   "endpoint_name": null,
-  "id": "eccc8baf-1699-40bd-89ba-fa1c075746cf",
+  "id": "6328dd32-e31c-41c8-a007-688e771d20c5",
   "is_component": false,
   "last_tested_version": "1.13.4",
   "locked": false,
-  "name": "Customer-Workflow Multi-Agent (backup 2026-11-27 15:55)",
+  "name": "Customer-Workflow Multi-Agent ",
   "tags": []
 }
